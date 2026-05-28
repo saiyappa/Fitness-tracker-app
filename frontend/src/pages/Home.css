@@ -1,0 +1,154 @@
+body {
+    margin: 0;
+  }
+  
+  /* MAIN BACKGROUND */
+  .home {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+    font-family: Arial, sans-serif;
+  }
+  
+  /* NAVBAR */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    align-items: center;
+  }
+  
+  .navbar a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+  }
+  
+  .nav-btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: #ff7e5f;
+  }
+  
+  /* HERO SECTION */
+  .home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 80px;
+  }
+  
+  /* LEFT */
+  .home-left {
+    max-width: 600px;
+  }
+  
+  .home-left h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .home-left p {
+    font-size: 18px;
+    color: #ccc;
+    margin-bottom: 30px;
+  }
+  
+  /* BUTTONS */
+  .buttons {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .btn {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .primary {
+    background: #ff7e5f;
+    color: white;
+  }
+  
+  .primary:hover {
+    background: #ff5722;
+  }
+  
+  .secondary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+  }
+  
+  .secondary:hover {
+    background: white;
+    color: black;
+  }
+  
+  /* RIGHT IMAGE */
+  .home-right img {
+    width: 650px;
+    border-radius: 100px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+  }
+  
+  /* FEATURES */
+  .features {
+    padding: 60px 80px;
+    text-align: center;
+  }
+  
+  .features h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+  
+  .feature-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+  }
+  
+  .card img {
+    width: 60px;
+    margin-bottom: 15px;
+  }
+  
+  .card p {
+    color: #ccc;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 255, 255, 0.2);
+  }
+  
+  /* EXTRA IMAGES */
+  .extra-section {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 40px;
+  }
+  
+  .extra-section img {
+    width: 300px;
+    border-radius: 15px;
+    transition: 0.3s;
+  }
+  
+  .extra-section img:hover {
+    transform: scale(1.05);
+  }
