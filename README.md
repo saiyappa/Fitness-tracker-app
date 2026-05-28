@@ -144,6 +144,7 @@ npm run dev
 
 Author
 
-**Sagar Managuli**
+**Saiyappa Lokhande** 
+
 
  
